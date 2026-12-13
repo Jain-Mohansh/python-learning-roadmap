@@ -1,3 +1,4 @@
+# safe_devision_calculator using finally
 try : 
     num1 = int(input("Enter the First number : "))
     num2 = int(input("Enter the Second number : "))
