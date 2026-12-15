@@ -1,5 +1,5 @@
 # 🐍 Python Learning Roadmap
-
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 > A practical journey of learning Python through consistent practice, problem-solving, and building real-world projects.
 
 Welcome to my Python learning repository! This repository documents my progress as I learn Python, strengthen my programming fundamentals, and gradually move towards more advanced concepts.
@@ -167,3 +167,11 @@ Some programs may be revised, optimized, or rewritten as my understanding improv
 ⭐ If you find this repository useful, feel free to explore it!
 
 **Made with Python 🐍 and a lot of curiosity.**
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright © 2026 Mohansh Jain.
