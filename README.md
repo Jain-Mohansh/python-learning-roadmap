@@ -1,5 +1,15 @@
 # 🐍 Python Learning Roadmap
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Files](https://img.shields.io/badge/Python_Files-230-FFD43B?style=for-the-badge)
+![Topics](https://img.shields.io/badge/Topics-21-22C55E?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-8B5CF6?style=for-the-badge)
+
+![Stars](https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square)
+![Forks](https://img.shields.io/github/forks/Jain-Mohansh/python-learning-roadmap?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/Jain-Mohansh/python-learning-roadmap?style=flat-square)
 > A practical journey of learning Python through consistent practice, problem-solving, and building real-world projects.
 
 Welcome to my Python learning repository! This repository documents my progress as I learn Python, strengthen my programming fundamentals, and gradually move towards more advanced concepts.
