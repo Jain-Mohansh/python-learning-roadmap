@@ -4,7 +4,7 @@
 [![MIT License](https://img.shields.io/badge/License-MIT-8250DF)](./LICENSE)
 ![GitHub stars](https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square)
 
-**22 topics · 17 chapter guides · 236 Python files**
+**22 topics · 22 chapter guides · 236 Python files**
 
 Learn Python through examples from school and everyday life. Start with the price of a notebook, keep score during a cricket match, then build a contact manager you can run in the terminal.
 
@@ -73,7 +73,7 @@ The first line joins two strings. The second converts both prices to integers be
 | [15. Sets](./15_Sets/) | Find students who play both kabaddi and kho-kho. |
 | [16. Dictionaries](./16_Dictionaries/) | Look up a student’s marks by roll number. |
 
-### 17–21 · Practice files only
+### 17–21 · Loop behaviour, exceptions and enumeration
 
 | Topic | What you’ll practise |
 | --- | --- |
@@ -131,4 +131,3 @@ These are my practice attempts. If you find a mistake, please open an issue with
 ## License
 
 Copyright © 2026 Mohansh Jain. Released under the [MIT License](./LICENSE).
-
