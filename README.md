@@ -1,187 +1,134 @@
 # 🐍 Python Learning Roadmap
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+![Python 3.10 or newer](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+[![MIT License](https://img.shields.io/badge/License-MIT-8250DF)](./LICENSE)
+![GitHub stars](https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square)
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Files](https://img.shields.io/badge/Python_Files-230-FFD43B?style=for-the-badge)
-![Topics](https://img.shields.io/badge/Topics-21-22C55E?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-8B5CF6?style=for-the-badge)
+**22 topics · 17 chapter guides · 236 Python files**
 
-![Stars](https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square)
-![Forks](https://img.shields.io/github/forks/Jain-Mohansh/python-learning-roadmap?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/Jain-Mohansh/python-learning-roadmap?style=flat-square)
-> A practical journey of learning Python through consistent practice, problem-solving, and building real-world projects.
+Learn Python through examples from school and everyday life. Start with the price of a notebook, keep score during a cricket match, then build a contact manager you can run in the terminal.
 
-Welcome to my Python learning repository! This repository documents my progress as I learn Python, strengthen my programming fundamentals, and gradually move towards more advanced concepts.
+[Start with Chapter 01](./01_Type%20Casting/) · [Browse all topics](#topic-index) · [Run a program](#run-a-program) · [Try a challenge](#practice-challenges)
 
-Rather than simply following tutorials, I focus on writing code, solving problems independently, experimenting with different approaches, and improving my solutions over time.
+## Try this first
 
----
+Two notebooks cost ₹25 and ₹15. Someone entered both prices as text. What will each line print?
 
-## 🎯 Objectives
+```python
+first = "25"
+second = "15"
 
-- Build a strong foundation in Python programming.
-- Develop logical thinking and problem-solving skills.
-- Practice writing clean, readable, and maintainable code.
-- Understand programming concepts through practical implementation.
-- Gradually explore advanced Python concepts.
-- Apply my knowledge by building real-world projects.
-
----
-
-## 📚 Learning Roadmap
-
-The repository is organized topic-wise to make learning and revision easier.
-
-| # | Topic | Status |
-|---|---|---|
-| 01 | Python Basics & Introduction | ✅ |
-| 02 | Variables and Data Types | ✅ |
-| 03 | Type Casting | ✅ |
-| 04 | User Input | ✅ |
-| 05 | Strings and String Methods | ✅ |
-| 06 | Conditional Statements | ✅ |
-| 07 | Match-Case Statements | ✅ |
-| 08 | Loops | ✅ |
-| 09 | Break and Continue | ✅ |
-| 10 | Functions | 🔄 |
-| 11 | Lists and List Methods | 🔄 |
-| 12 | Tuples | 🔄 |
-| 13 | Sets and Dictionaries | ⬜ |
-| 14 | File Handling | ⬜ |
-| 15 | Exception Handling | ⬜ |
-| 16 | Object-Oriented Programming | ⬜ |
-| 17 | Modules and Packages | ⬜ |
-| 18 | Functional Programming | ⬜ |
-| 19 | Advanced Python Concepts | ⬜ |
-| 20 | Practical Projects | 🔄 |
-
-*Update the status symbols as you complete each topic.*
-
-**Legend:**
-- ✅ Completed
-- 🔄 In Progress
-- ⬜ Planned
-
----
-
-## 📂 Repository Structure
-
-The repository follows a topic-wise structure. Each topic contains relevant Python programs, exercises, and practice problems.
-
-```text
-python-learning-roadmap/
-│
-├── 01-Python-Basics/
-├── 02-Variables-and-Data-Types/
-├── 03-Type-Casting/
-├── 04-User-Input/
-├── 05-Strings/
-├── 06-Conditional-Statements/
-├── 07-Match-Case/
-├── 08-Loops/
-├── 09-Break-and-Continue/
-├── 10-Functions/
-├── 11-Lists/
-├── 12-Tuples/
-├── 13-Sets-and-Dictionaries/
-├── 14-File-Handling/
-├── 15-Exception-Handling/
-├── 16-OOP/
-├── 17-Modules-and-Packages/
-├── 18-Functional-Programming/
-├── 19-Advanced-Python/
-├── 20-Projects/
-│
-└── README.md
+print(first + second)
+print(int(first) + int(second))
 ```
 
-*The structure represents the planned organization; folders will be added as the repository evolves.*
+<details>
+<summary>Check your answer</summary>
 
----
+```text
+2515
+40
+```
 
-## 💡 Learning Approach
+The first line joins two strings. The second converts both prices to integers before adding them. Now try changing `"25"` to `"25.50"`. Which conversion would you use?
 
-I follow a practice-oriented approach:
+[Review type casting](./01_Type%20Casting/)
 
-1. Understand the concept and its fundamentals.
-2. Write programs to explore how it works.
-3. Solve exercises independently.
-4. Experiment with different approaches.
-5. Refactor and improve existing solutions.
-6. Apply the concepts in practical projects.
+</details>
 
-An exercise is considered complete only when I can solve it independently and understand the logic behind the solution.
+## Topic index
 
----
+**For theory and viva revision**, open a guide, read the definition and trace an example by hand. Try answering the questions at the end before expanding the answers.
 
-## 🛠️ Technologies & Tools
+**For coding practice**, pick a question and write your own solution first. Run it with a different input before comparing it with the linked Python file.
 
-| Technology | Purpose |
-|---|---|
-| Python | Primary programming language |
-| VS Code | Code editor |
-| Git | Version control |
-| GitHub | Code hosting and progress tracking |
+### 01–05 · Values, input and decisions
 
----
+| Topic | What you’ll practise |
+| --- | --- |
+| [01. Type Casting](./01_Type%20Casting/) | Convert the text `"25"` into a number you can add. |
+| [02. User Input](./02_User%20Input/) | Read two marks from the keyboard and calculate their sum. |
+| [03. Strings](./03_Strings/) | Keep the leading zeros in a roll number like `"007"`. |
+| [04. Conditional Statements](./04_Conditional%20Statements/) | Decide which team won a cricket match or whether it ended in a tie. |
+| [05. Match-Case Statements](./05_Match-Case%20Statements/) | Use a menu choice to select a canteen snack. |
 
-## 🚀 Projects
+### 06–10 · Loops, functions and sequences
 
-Alongside theoretical concepts and exercises, I believe in learning by building.
+| Topic | What you’ll practise |
+| --- | --- |
+| [06. Loops](./06_Loops/) | Build a multiplication table and trace a running total. |
+| [07. Break and Continue](./07_Break%20and%20Continue/) | Stop a search or skip one entry in a register. |
+| [08. Functions](./08_Functions/) | Explain why printing a result and returning it behave differently. |
+| [09. Lists](./09_Lists/) | Correct a cricket score while keeping the balls in order. |
+| [10. Tuples](./10_Tuples/) | Unpack a room number and a desk number from one pair. |
 
-Some of my practical projects include:
+### 11–16 · Formatting, code style and data structures
 
-- **Weather Application:** A Python application that retrieves weather information using an API.
-- **Paint Application:** A simple GUI-based drawing application built using Tkinter.
-- **Digital Clock:** A Python GUI application supporting both 12-hour and 24-hour formats.
+| Topic | What you’ll practise |
+| --- | --- |
+| [11. F-Strings](./11_F-Strings/) | Display a price in rupees with two decimal places. |
+| [12. Docstrings](./12_Docstrings/) | Write a function description that appears in `help()`. |
+| [13. PEP 8](./13_PEP%208/) | Make a stationery bill calculation easier to read. |
+| [14. Recursion](./14_Recursion/) | Trace the calls and returns in `factorial(3)`. |
+| [15. Sets](./15_Sets/) | Find students who play both kabaddi and kho-kho. |
+| [16. Dictionaries](./16_Dictionaries/) | Look up a student’s marks by roll number. |
 
-More projects will be added as I continue learning and experimenting.
+### 17–21 · Practice files only
 
----
+| Topic | What you’ll practise |
+| --- | --- |
+| [17. For Loop with Else](./17_For%20Loop%20with%20Else/) | Use `else` when a search ends without a `break`. |
+| [18. Exception Handling](./18_Exception%20Handling/) | Handle invalid input and division by zero. |
+| [19. Finally Keyword](./19_Finally%20Keyword/) | Run cleanup code after a `try` block. |
+| [20. Custom Errors](./20_Custom%20Errors/) | Raise an exception when a value breaks a rule. |
+| [21. enumerate()](./21_enumerate%28%29/) | Track a position and its value as you loop. |
 
-## 📈 Progress & Consistency
+### 22 · Environment setup
 
-This repository is an ongoing record of my programming journey.
+| Topic | What you’ll practise |
+| --- | --- |
+| [22. Virtual Environment](./22_Virtual%20Environment/) | Create two environments and check where packages are installed. |
 
-I believe that programming is not just about learning syntax but about developing the ability to think logically, solve problems, and build useful things.
+## Run a program
 
-My goal is to become a better programmer through consistent practice and continuous improvement.
+Use Python 3.10 or newer for the `match` examples. If you already have the repository on your computer, open its main folder in VS Code and launch the terminal. Otherwise, download and extract the ZIP from **Code → Download ZIP**, or clone it with Git.
 
----
+```bash
+git clone https://github.com/Jain-Mohansh/python-learning-roadmap.git
+cd python-learning-roadmap
+```
 
-## 🎯 Long-Term Direction
+Run [the first type conversion example](./01_Type%20Casting/easy/convert%20100%20to%20a%20string.py) from the repository root.
 
-My long-term learning interests include:
+**Windows**
 
-- Data Structures and Algorithms
-- Data Analysis
-- Artificial Intelligence
-- Machine Learning
-- Software Development
+```powershell
+py "01_Type Casting/easy/convert 100 to a string.py"
+```
 
-This Python repository is the foundation upon which I plan to build these skills.
+**macOS or Linux**
 
----
+```bash
+python3 "01_Type Casting/easy/convert 100 to a string.py"
+```
 
-## 📌 A Note
+The program prints `100` twice. Look at the type shown below each number. The first is `int` and the second is `str`. What would happen if you multiplied each value by 2?
 
-This repository is a learning journal, not a collection of perfect solutions.
+## Practice challenges
 
-Some programs may be revised, optimized, or rewritten as my understanding improves. Mistakes and improvements are part of the learning process.
+| Open an example | Extend it yourself |
+| --- | --- |
+| [Palindrome checker](./03_Strings/medium/Check%20whether%20a%20string%20is%20a%20palindrome.py) | Make `Naman` pass even with a capital N. |
+| [Contact manager](./16_Dictionaries/Challenge/Build%20a%20contact%20manager%20using%20dictionaries.py) | Handle a menu entry such as `abc` without crashing. |
+| [Student management system](./16_Dictionaries/Challenge/Build%20a%20student%20management%20system.py) | Ask before replacing an existing roll number. |
 
-**Learn → Practice → Experiment → Build → Improve.**
+## About this repository
 
----
+I’m Mohansh Jain. I started this repository to keep track of my Python practice. I mark a problem complete when I can solve it on my own and explain why the solution works.
 
-⭐ If you find this repository useful, feel free to explore it!
+These are my practice attempts. If you find a mistake, please open an issue with the file path, the input you tried and the output you expected. A small example that reproduces the problem helps me check the fix.
 
-**Made with Python 🐍 and a lot of curiosity.**
+## License
 
----
+Copyright © 2026 Mohansh Jain. Released under the [MIT License](./LICENSE).
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
-Copyright © 2026 Mohansh Jain.
