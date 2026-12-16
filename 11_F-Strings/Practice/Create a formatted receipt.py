@@ -5,17 +5,20 @@ product = input("Enter Product Name : ")
 price = float(input("Enter Product Price : ₹"))
 quantity = int(input("Enter Quantity : "))
 
-total = price * quantity
+if quantity <= 0 or price < 0:
+    print('Check the quantity and price.')
+else:
+    total = price * quantity
 
 
-print("\n========= CUSTOMER RECEIPT =========")
+    print("\n========= CUSTOMER RECEIPT =========")
 
-print(f"Customer Name : {name}")
-print(f"Product Name  : {product}")
-print(f"Price         : ₹{price:.2f}")
-print(f"Quantity      : {quantity}")
-print("-------------------------------------")
-print(f"Total Amount  : ₹{total:.2f}")
+    print(f"Customer Name : {name}")
+    print(f"Product Name  : {product}")
+    print(f"Price         : ₹{price:.2f}")
+    print(f"Quantity      : {quantity}")
+    print("-------------------------------------")
+    print(f"Total Amount  : ₹{total:.2f}")
 
-print("=====================================")
-print("          THANK YOU!")
+    print("=====================================")
+    print("          THANK YOU!")

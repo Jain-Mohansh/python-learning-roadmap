@@ -2,3 +2,5 @@
 a = 'Hi'
 if a.endswith('i'):
     print(True)
+else:
+    print(False)

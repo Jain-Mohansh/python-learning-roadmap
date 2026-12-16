@@ -7,7 +7,9 @@ balance = 5000
 
 withdraw = int(input("Enter amount to withdraw: "))
 
-if withdraw <= balance:
+if withdraw <= 0:
+    print("Enter a positive amount.")
+elif withdraw <= balance:
     balance -= withdraw
     print("Withdrawal successful!")
     print("Remaining balance:", balance)

@@ -1,6 +1,9 @@
 # Calculate sum from 1 to N recursively
 
 def sum_numbers(n):
+    if n < 0:
+        raise ValueError('Enter a non-negative integer.')
+
 
     if n == 0:
         return 0

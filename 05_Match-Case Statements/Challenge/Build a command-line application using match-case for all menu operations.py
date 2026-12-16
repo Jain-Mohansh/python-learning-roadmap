@@ -1,6 +1,8 @@
 
 # Build a command-line ATM application using match-case
 
+import math
+
 balance = 5000
 
 while True:
@@ -23,7 +25,7 @@ while True:
             case 2:
                 amount = float(input("Enter deposit amount: ₹"))
 
-                if amount > 0:
+                if math.isfinite(amount) and amount > 0:
                     balance += amount
                     print(f"₹{amount:.2f} deposited successfully!")
                     print(f"Updated balance: ₹{balance:.2f}")
@@ -33,7 +35,7 @@ while True:
             case 3:
                 amount = float(input("Enter withdrawal amount: ₹"))
 
-                if amount <= 0:
+                if not math.isfinite(amount) or amount <= 0:
                     print("Please enter an amount greater than zero.")
                 elif amount > balance:
                     print("Insufficient balance!")

@@ -1,7 +1,7 @@
 # Create a formatted student report
 
 name = input("Enter Student Name : ")
-roll_no = int(input("Enter Roll Number : "))
+roll_no = input("Enter Roll Number : ")
 
 english = int(input("Enter English Marks : "))
 maths = int(input("Enter Maths Marks : "))

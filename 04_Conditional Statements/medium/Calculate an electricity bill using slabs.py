@@ -10,13 +10,16 @@
     Above 400 units → ₹7 per unit
 '''
 units = int(input('Enter the electricity units used : '))
-if units <= 100:
-    bill = units * 2
-elif units <=200:
-    bill = 100 * 2 + (units-100) * 3
-elif units <= 400:
-    bill = 100 * 2 + (100 * 3) + ((units - 200) * 5)
+if units < 0:
+    print('Units cannot be negative.')
 else:
-    bill = 100 * 2 + (100 * 3) + (200 * 5) + (units - 400) * 7
+    if units <= 100:
+        bill = units * 2
+    elif units <=200:
+        bill = 100 * 2 + (units-100) * 3
+    elif units <= 400:
+        bill = 100 * 2 + (100 * 3) + ((units - 200) * 5)
+    else:
+        bill = 100 * 2 + (100 * 3) + (200 * 5) + (units - 400) * 7
 
-print(bill)
+    print(bill)

@@ -3,21 +3,22 @@ menu = '''1. Option 1
 2. Option 2
 3. Option 3
 4. Option 4
-4. Exit
+5. Exit
 '''
 while True:
-    choice = int(input('Enter the choice (1-5) : '))
+    print(menu)
+    choice = input('Enter the choice (1-5) : ').strip()
 
     match choice:
-        case 1:
+        case '1':
             print('You Have selected Option 1')
-        case 2:
+        case '2':
             print('You Have selected Option 2')
-        case 3:
+        case '3':
             print('You Have selected Option 3')
-        case 4:
+        case '4':
             print('You Have selected Option 4')
-        case 5:
+        case '5':
             print('Exiting Program...')
             break
         case _:

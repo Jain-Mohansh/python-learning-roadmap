@@ -6,4 +6,7 @@ products = {"Apple" : 80,
 
 choice = input("Enter the choice(Apple, Banana, Mango) : ").capitalize()
 
-print(f"The print of {choice} : ₹{products.get(choice)}")
+if choice not in products:
+    print('Product not found.')
+else:
+    print(f"The price of {choice} : ₹{products.get(choice)}")

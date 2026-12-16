@@ -27,26 +27,27 @@ def menu():
 while True:
     menu()
 
-    choice = int(input('Enter your choice : '))
+    choice = input('Enter your choice : ').strip()
 
-    if choice == 5:
+    if choice == '5':
         print('Thank you!')
         break
+
+    if choice not in ('1', '2', '3', '4'):
+        print('Invalid choice')
+        continue
 
     a = int(input('Enter first number : '))
     b = int(input('Enter second number : '))
 
-    if choice == 1:
+    if choice == '1':
         print('Result :', add(a, b))
 
-    elif choice == 2:
+    elif choice == '2':
         print('Result :', subtract(a, b))
 
-    elif choice == 3:
+    elif choice == '3':
         print('Result :', multiply(a, b))
 
-    elif choice == 4:
+    elif choice == '4':
         print('Result :', divide(a, b))
-
-    else:
-        print('Invalid choice')

@@ -1,6 +1,9 @@
 # Generate Fibonacci recursively
 
 def fibonacci(n):
+    if n < 0:
+        raise ValueError('Enter a non-negative integer.')
+
 
     if n == 0:
         return 0

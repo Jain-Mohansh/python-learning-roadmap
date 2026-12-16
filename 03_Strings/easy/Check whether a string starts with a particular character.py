@@ -2,3 +2,5 @@
 a = 'This is a string'
 if a.startswith("T") :
     print(True)
+else:
+    print(False)

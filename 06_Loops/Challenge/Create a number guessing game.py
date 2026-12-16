@@ -1,19 +1,21 @@
 # Create a number guessing game
 import random
-number = random.randint(1,100)
-win = 0
-print(number)
+
 def gameplay():
+    number = random.randint(1,100)
     while True:
-        guess = int(input('Enter your guess : '))
+        guess = input('Enter your guess (1-100) : ').strip()
+        if not guess.isdecimal() or not 1 <= int(guess) <= 100:
+            print('Enter a number from 1 to 100.')
+            continue
+        guess = int(guess)
         if guess == number:
             print('You Win!!!')
-            win = 1
             break
         elif guess > number:
-            print('Your guess is greater then the number.')
+            print('Your guess is greater than the number.')
         else:
-            print('Your guess is smaller then the number.')
+            print('Your guess is smaller than the number.')
 
 def replay():
     gameplay()

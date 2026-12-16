@@ -1,6 +1,6 @@
 # Print a month based on a number
 # Print a day based on a number
-number = int(input('Enter the day number : '))
+number = int(input('Enter the month number : '))
 
 match number:
     case 1:

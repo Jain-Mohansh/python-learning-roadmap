@@ -14,15 +14,18 @@ quantity = int(input("Enter Quantity : "))
 
 price = products.get(choice)
 
-total = price * quantity
+if price is None or quantity <= 0:
+    print('Check the product and enter a positive quantity.')
+else:
+    total = price * quantity
 
-print("\n========== BILL ==========")
+    print("\n========== BILL ==========")
 
-print(f"Customer Name : {name}")
-print(f"Product       : {choice}")
-print(f"Price         : ₹{price}")
-print(f"Quantity      : {quantity}")
-print(f"Total Amount  : ₹{total}")
+    print(f"Customer Name : {name}")
+    print(f"Product       : {choice}")
+    print(f"Price         : ₹{price}")
+    print(f"Quantity      : {quantity}")
+    print(f"Total Amount  : ₹{total}")
 
-print("==========================")
-print("     THANK YOU!")
+    print("==========================")
+    print("     THANK YOU!")

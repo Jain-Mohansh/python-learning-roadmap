@@ -3,9 +3,8 @@ class InvalidMarksError(Exception):
     pass
 
 
-marks = int(input("Enter your marks: "))
-
 try:
+    marks = int(input("Enter your marks: "))
     if marks < 0 or marks > 100:
         raise InvalidMarksError("Invalid marks! Enter marks between 0 and 100.")
     else:
@@ -13,3 +12,5 @@ try:
 
 except InvalidMarksError as e:
     print("Error:", e)
+except ValueError:
+    print("Enter a whole number.")

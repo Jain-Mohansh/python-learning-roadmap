@@ -2,6 +2,7 @@
 
 def sum_digits(n):
 
+    n = abs(n)
     if n == 0:
         return 0
 

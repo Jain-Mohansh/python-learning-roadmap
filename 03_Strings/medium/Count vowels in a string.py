@@ -3,7 +3,7 @@ a = "hello world"
 
 count = 0
 for ch in a:
-    if ch in "aeiou":
+    if ch.lower() in "aeiou":
         count += 1
 
 print(count)

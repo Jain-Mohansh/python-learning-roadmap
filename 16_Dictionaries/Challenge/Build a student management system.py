@@ -8,12 +8,23 @@ while True:
     print("3. Search Student")
     print("4. Exit")
 
-    choice = int(input("Enter your choice: "))
+    choice = input("Enter your choice: ").strip()
 
-    if choice == 1:
-        roll = int(input("Enter Roll Number: "))
+    if choice == '1':
+        try:
+            roll = int(input("Enter Roll Number: "))
+        except ValueError:
+            print("Enter a valid roll number.")
+            continue
+        if roll in students:
+            print("Roll number already exists!")
+            continue
         name = input("Enter Student Name: ")
-        marks = float(input("Enter Marks: "))
+        try:
+            marks = float(input("Enter Marks: "))
+        except ValueError:
+            print("Enter valid marks.")
+            continue
 
         students[roll] = {
             "name": name,
@@ -22,14 +33,18 @@ while True:
 
         print("Student added successfully!")
 
-    elif choice == 2:
+    elif choice == '2':
         for roll, details in students.items():
             print("Roll Number:", roll)
             print("Name:", details["name"])
             print("Marks:", details["marks"])
 
-    elif choice == 3:
-        roll = int(input("Enter Roll Number: "))
+    elif choice == '3':
+        try:
+            roll = int(input("Enter Roll Number: "))
+        except ValueError:
+            print("Enter a valid roll number.")
+            continue
 
         if roll in students:
             print("Name:", students[roll]["name"])
@@ -37,7 +52,7 @@ while True:
         else:
             print("Student not found!")
 
-    elif choice == 4:
+    elif choice == '4':
         print("Exiting Student Management System.")
         break
 

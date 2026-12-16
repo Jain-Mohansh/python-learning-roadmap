@@ -10,3 +10,5 @@ match choice:
         print('You selected Subtract')
     case 3:
         print('You selected Multiply')
+    case _:
+        print('Invalid choice!')
