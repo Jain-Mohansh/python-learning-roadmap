@@ -1,5 +1,9 @@
 # 07. Break and Continue
 
+[← Loops](../06_Loops/) · [Course index](../README.md#topic-index) · [Functions →](../08_Functions/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **Loop control statements** change what happens next inside a loop. `break` ends the nearest loop. `continue` skips the rest of the current iteration and starts the next one if there is one.
@@ -142,4 +146,4 @@ No. The first example still prints `Done` after the loop.
 
 ---
 
-[← Loops](../06_Loops/) · [Roadmap](../README.md) · [Functions →](../08_Functions/)
+[← Loops](../06_Loops/) · [Course index](../README.md#topic-index) · [Functions →](../08_Functions/)

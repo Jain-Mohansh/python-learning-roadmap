@@ -1,18 +1,22 @@
 # 09. Lists
 
+[← Functions](../08_Functions/) · [Course index](../README.md#topic-index) · [Tuples →](../10_Tuples/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **list** (`list`) stores items in order. You can change, add or remove items, and the same value can appear more than once. Write the items inside square brackets, as in `[4, 1, 4]`.
+
+## What you’ll practise
+
+Read a score by position, correct an entry and sort a copy while keeping the original order.
 
 ## Syntax
 
 ```python
 runs = [1, 4, 0, 2, 4, 6]
 ```
-
-## What you’ll practise
-
-Read a score by position, correct an entry and sort a copy while keeping the original order.
 
 ## Follow a cricket over
 
@@ -131,9 +135,9 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Find the missing number from 1 to N](./Challenge/Find%20the%20missing%20number%20from%201%20to%20N.py)
 - [ ] [Find duplicate elements](./Challenge/Find%20duplicate%20elements.py)
 - [ ] [Find intersection of three lists](./Challenge/Find%20intersection%20of%20three%20lists.py)
-- [ ] Sort a list without using `sort()` or `sorted()`. *(Independent exercise)*
+- [ ] Sort a list without using `sort()` or `sorted()`. *(Independent practice)*
 
-## Interview questions
+## Theory and viva questions
 
 Try answering aloud, then expand each question to check your reasoning.
 
@@ -160,4 +164,4 @@ Both names point to the same list. For a list of numbers, use `backup = runs.cop
 
 ---
 
-[← Functions](../08_Functions/) · [Roadmap](../README.md) · [Tuples →](../10_Tuples/)
+[← Functions](../08_Functions/) · [Course index](../README.md#topic-index) · [Tuples →](../10_Tuples/)

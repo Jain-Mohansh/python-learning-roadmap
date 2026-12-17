@@ -1,5 +1,9 @@
 # 14. Recursion
 
+[← PEP 8](../13_PEP%208/) · [Course index](../README.md#topic-index) · [Sets →](../15_Sets/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **Recursion** is a technique in which a function calls itself to solve a smaller version of a problem. A **base case** gives an answer directly. A **recursive case** makes another call that moves towards a base case.
@@ -133,8 +137,8 @@ The call with 1 resumes first after the base case. It prints 1, then the waiting
 - [ ] [Generate Fibonacci recursively](./medium/Generate%20Fibonacci%20recursively.py)
 - [ ] [Calculate `x^n` recursively](./medium/Calculate%20x%5En%20recursively.py)
 - [ ] [Find GCD recursively](./medium/Find%20GCD%20recursively.py)
-- [ ] Solve Tower of Hanoi *(Independent exercise)*
-- [ ] Implement binary search recursively *(Independent exercise)*
+- [ ] Solve Tower of Hanoi *(Independent practice)*
+- [ ] Implement binary search recursively *(Independent practice)*
 
 ## Theory and viva questions
 
@@ -163,4 +167,4 @@ For a long countdown or a running total, a loop avoids building up many waiting 
 
 ---
 
-[← PEP 8](../13_PEP%208/) · [Roadmap](../README.md) · [Sets →](../15_Sets/)
+[← PEP 8](../13_PEP%208/) · [Course index](../README.md#topic-index) · [Sets →](../15_Sets/)

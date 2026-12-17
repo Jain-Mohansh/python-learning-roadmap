@@ -1,18 +1,22 @@
 # 01. Type Casting
 
+[Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **Type casting** means converting a value from one data type to another. For example, `"25"` is text, while `25` is an integer you can use in a calculation.
+
+## What you’ll practise
+
+Choose when to keep text and when to convert it to a number.
 
 ## Syntax
 
 ```python
 price = int("25")
 ```
-
-## What you’ll practise
-
-Choose when to keep text and when to convert it to a number.
 
 ## Add two notebook prices
 
@@ -119,7 +123,7 @@ Try each question before opening its link. Tick it off in your own copy when you
 - [ ] [Take `"10 20 30 40 50"` as input and convert it into `[10, 20, 30, 40, 50]`](./Challenge/Take%20numbers%20as%20input%20and%20convert%20it%20into%20list.py)
 - [ ] [Take comma-separated marks and calculate their average](./Challenge/Take%20comma-separated%20marks%20and%20calculate%20their%20average.py)
 
-## Interview questions
+## Theory and viva questions
 
 <details>
 <summary>Does int() round a number?</summary>
@@ -144,4 +148,4 @@ No. It returns an integer. Assign it to a variable if you want to use it again.
 
 ---
 
-[Roadmap](../README.md) · [User Input](../02_User%20Input/) →
+[Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)

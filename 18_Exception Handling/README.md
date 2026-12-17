@@ -1,5 +1,9 @@
 # 18. Exception Handling
 
+[← For Loop with Else](../17_For%20Loop%20with%20Else/) · [Course index](../README.md#topic-index) · [Finally Keyword →](../19_Finally%20Keyword/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 An **exception** is a signal that something happened during execution that interrupted the normal flow of a program. **Exception handling** lets you decide how to respond to a particular problem.
@@ -154,4 +158,4 @@ Yes. Use `except (ValueError, TypeError):` when you can respond to both in the s
 
 ---
 
-[← For Loop with Else](../17_For%20Loop%20with%20Else/) · [Roadmap](../README.md) · [Finally Keyword →](../19_Finally%20Keyword/)
+[← For Loop with Else](../17_For%20Loop%20with%20Else/) · [Course index](../README.md#topic-index) · [Finally Keyword →](../19_Finally%20Keyword/)

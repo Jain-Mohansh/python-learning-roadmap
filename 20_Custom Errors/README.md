@@ -1,4 +1,8 @@
-# 20. Custom errors
+# 20. Custom Errors
+
+[← Finally Keyword](../19_Finally%20Keyword/) · [Course index](../README.md#topic-index) · [enumerate() →](../21_enumerate%28%29/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
 ## Definition
 
@@ -130,13 +134,13 @@ The second request leaves the count at zero. Checking before subtraction prevent
 > [!TIP]
 > Try each task before opening the linked example. Tick it off in your own copy when you can explain the result.
 
-In the balance exercise, also test zero and negative amounts. The current example needs an extra check to reject them.
+Try `0`, `-100`, `5000` and `5001` in the withdrawal exercise. Which entries leave the balance unchanged? Which one raises `InsufficientBalanceError`?
 
 - [ ] [Create `InvalidAgeError`](./Practice/Custom_age_error.py)
-- [ ] Raise it for an invalid age *(Independent practice)*
+- [ ] [Raise the age error when the input fails the example’s age check](./Practice/Custom_age_error.py)
 - [ ] [Create `InsufficientBalanceError`](./Practice/InsufficientBalanceError.py)
-- [ ] Use it in a bank account *(Independent practice)*
-- [ ] [Create `InvalidPasswordError`](./Practice/passworderror.py)
+- [ ] [Use the error in a withdrawal example](./Practice/InsufficientBalanceError.py)
+- [ ] [Create a custom error for an incorrect password](./Practice/passworderror.py)
 - [ ] [Create a custom exception for invalid marks](./Practice/invalidmarks.py)
 - [ ] [Handle custom exceptions using `try-except`](./Practice/main_exceptionhandling.py)
 
@@ -167,4 +171,4 @@ Try −1, 0, 100 and 101 to test both boundaries. Also try text such as `"ten"` 
 
 ---
 
-[← Finally Keyword](../19_Finally%20Keyword/) · [Roadmap](../README.md) · [enumerate() →](../21_enumerate%28%29/)
+[← Finally Keyword](../19_Finally%20Keyword/) · [Course index](../README.md#topic-index) · [enumerate() →](../21_enumerate%28%29/)

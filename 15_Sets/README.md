@@ -1,18 +1,22 @@
 # 15. Sets
 
+[← Recursion](../14_Recursion/) · [Course index](../README.md#topic-index) · [Dictionaries →](../16_Dictionaries/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **set** (`set`) is an unordered collection of distinct items. Each value appears only once. Write a non-empty set with curly braces, as in `{11, 12, 15}`.
+
+## What you’ll practise
+
+Count students without counting anyone twice, check membership and compare two groups.
 
 ## Syntax
 
 ```python
 players = {11, 12, 15}
 ```
-
-## What you’ll practise
-
-Count students without counting anyone twice, check membership and compare two groups.
 
 ## Count sports day registrations
 
@@ -125,7 +129,7 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Find all unique words in a sentence](./Challenge/Find%20all%20unique%20words%20in%20a%20sentence.py)
 - [ ] [Find characters that occur in one string but not another](./Challenge/Find%20characters%20that%20occur%20in%20one%20string%20but%20not%20another.py)
 
-## Interview questions
+## Theory and viva questions
 
 Try answering aloud, then expand each question to check your reasoning.
 
@@ -152,4 +156,4 @@ No. Set members must be hashable. A list is mutable and unhashable. A tuple of i
 
 ---
 
-[← Recursion](../14_Recursion/) · [Roadmap](../README.md) · [Dictionaries →](../16_Dictionaries/)
+[← Recursion](../14_Recursion/) · [Course index](../README.md#topic-index) · [Dictionaries →](../16_Dictionaries/)

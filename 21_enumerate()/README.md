@@ -1,5 +1,9 @@
 # 21. enumerate()
 
+[← Custom Errors](../20_Custom%20Errors/) · [Course index](../README.md#topic-index) · [Virtual Environment →](../22_Virtual%20Environment/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **enumerate()** is a built-in Python function that pairs each item from an iterable with a running count. Counting starts at zero unless you supply a different starting value.
@@ -137,4 +141,4 @@ Once the iterator has been exhausted it has no more pairs. Create a fresh one fr
 
 ---
 
-[← Custom Errors](../20_Custom%20Errors/) · [Roadmap](../README.md) · [Virtual Environment →](../22_Virtual%20Environment/)
+[← Custom Errors](../20_Custom%20Errors/) · [Course index](../README.md#topic-index) · [Virtual Environment →](../22_Virtual%20Environment/)

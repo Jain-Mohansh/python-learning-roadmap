@@ -1,5 +1,9 @@
 # 12. Docstrings
 
+[← F-Strings](../11_F-Strings/) · [Course index](../README.md#topic-index) · [PEP 8 →](../13_PEP%208/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **docstring** is a string literal placed as the first statement in a module, function, class or method. It explains what that piece of code does. Python makes it available through `__doc__`.
@@ -144,4 +148,4 @@ Further reading · [PEP 257, Docstring Conventions](https://peps.python.org/pep-
 
 ---
 
-[← F-Strings](../11_F-Strings/) · [Roadmap](../README.md) · [PEP 8 →](../13_PEP%208/)
+[← F-Strings](../11_F-Strings/) · [Course index](../README.md#topic-index) · [PEP 8 →](../13_PEP%208/)

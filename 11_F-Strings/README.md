@@ -1,5 +1,9 @@
 # 11. F-Strings
 
+[← Tuples](../10_Tuples/) · [Course index](../README.md#topic-index) · [Docstrings →](../12_Docstrings/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 An **f-string** is a formatted string literal. Put `f` before the opening quote and enclose an expression in braces. Python evaluates the expression and puts its formatted result into the text.
@@ -131,4 +135,4 @@ The formatted result is a string. The variable holding the original number keeps
 
 ---
 
-[← Tuples](../10_Tuples/) · [Roadmap](../README.md) · [Docstrings →](../12_Docstrings/)
+[← Tuples](../10_Tuples/) · [Course index](../README.md#topic-index) · [Docstrings →](../12_Docstrings/)

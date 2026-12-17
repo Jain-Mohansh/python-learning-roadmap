@@ -1,14 +1,16 @@
-# 🐍 Python Learning Roadmap
+<h1 align="center"><img src="./assets/python-learning-roadmap.png" width="100%" alt="Python Learning Roadmap — Learn by solving problems."></h1>
 
-![Python 3.10 or newer](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-[![MIT License](https://img.shields.io/badge/License-MIT-8250DF)](./LICENSE)
-![GitHub stars](https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 or newer">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-8250DF" alt="MIT license"></a>
+  <a href="https://github.com/Jain-Mohansh/python-learning-roadmap/stargazers"><img src="https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square" alt="GitHub stars"></a>
+</p>
 
-**22 topics · 22 chapter guides · 236 Python files**
+<p align="center"><strong>22 chapter guides · 236 Python files</strong></p>
 
-Learn Python through examples from school and everyday life. Start with the price of a notebook, keep score during a cricket match, then build a contact manager you can run in the terminal.
+[Start learning](./01_Type%20Casting/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Practice challenges](#practice-challenges)
 
-[Start with Chapter 01](./01_Type%20Casting/) · [Browse all topics](#topic-index) · [Run a program](#run-a-program) · [Try a challenge](#practice-challenges)
+Learn Python by calculating the cost of notebooks, keeping score in a cricket match and building a contact manager. Each chapter includes worked examples, practice tasks and questions for viva revision.
 
 ## Try this first
 
@@ -30,7 +32,7 @@ print(int(first) + int(second))
 40
 ```
 
-The first line joins two strings. The second converts both prices to integers before adding them. Now try changing `"25"` to `"25.50"`. Which conversion would you use?
+The first line joins two strings. The second converts both prices to integers before adding them. Now try changing `"25"` to `"25.50"`. Use `float()` to read decimal text. Try it with both prices and predict the new total.
 
 [Review type casting](./01_Type%20Casting/)
 
@@ -98,7 +100,7 @@ git clone https://github.com/Jain-Mohansh/python-learning-roadmap.git
 cd python-learning-roadmap
 ```
 
-Run [the first type conversion example](./01_Type%20Casting/easy/convert%20100%20to%20a%20string.py) from the repository root.
+Run [a type conversion example](./01_Type%20Casting/easy/convert%20100%20to%20a%20string.py) from the repository root.
 
 **Windows**
 
@@ -119,14 +121,16 @@ The program prints `100` twice. Look at the type shown below each number. The fi
 | Open an example | Extend it yourself |
 | --- | --- |
 | [Palindrome checker](./03_Strings/medium/Check%20whether%20a%20string%20is%20a%20palindrome.py) | Make `Naman` pass even with a capital N. |
-| [Contact manager](./16_Dictionaries/Challenge/Build%20a%20contact%20manager%20using%20dictionaries.py) | Handle a menu entry such as `abc` without crashing. |
-| [Student management system](./16_Dictionaries/Challenge/Build%20a%20student%20management%20system.py) | Ask before replacing an existing roll number. |
+| [Contact manager](./16_Dictionaries/Challenge/Build%20a%20contact%20manager%20using%20dictionaries.py) | Find a contact even if the search uses different capital letters. |
+| [Student management system](./16_Dictionaries/Challenge/Build%20a%20student%20management%20system.py) | Add an option to update marks without changing the student’s name. |
+
+[Back to all chapters](#topic-index)
 
 ## About this repository
 
 I’m Mohansh Jain. I started this repository to keep track of my Python practice. I mark a problem complete when I can solve it on my own and explain why the solution works.
 
-These are my practice attempts. If you find a mistake, please open an issue with the file path, the input you tried and the output you expected. A small example that reproduces the problem helps me check the fix.
+These are my practice attempts. If you find a mistake, please [open an issue](https://github.com/Jain-Mohansh/python-learning-roadmap/issues/new) with the file path, the input you tried and the output you expected. A small example that reproduces the problem helps me check the fix.
 
 ## License
 

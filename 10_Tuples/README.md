@@ -1,18 +1,22 @@
 # 10. Tuples
 
+[← Lists](../09_Lists/) · [Course index](../README.md#topic-index) · [F-Strings →](../11_F-Strings/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **tuple** (`tuple`) is an ordered collection of items whose positions cannot be reassigned after creation. A tuple can contain repeated values. You’ll often see it written with parentheses, as in `("B", 12)`.
+
+## What you’ll practise
+
+Read values by position, unpack a pair into named variables and recognise a one-item tuple.
 
 ## Syntax
 
 ```python
 seat = (12, 4)
 ```
-
-## What you’ll practise
-
-Read values by position, unpack a pair into named variables and recognise a one-item tuple.
 
 ## Read a seat assignment
 
@@ -111,7 +115,7 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Create and access a nested tuple](./Practice/Create%20and%20access%20a%20nested%20tuple.py)
 - [ ] [Create a function that returns multiple values using a tuple](./Practice/Create%20a%20function%20that%20returns%20multiple%20values%20using%20a%20tuple.py)
 
-## Interview questions
+## Theory and viva questions
 
 Try answering aloud, then expand each question to check your reasoning.
 
@@ -138,4 +142,4 @@ Yes. You can change the contents of that inner list, even though you cannot repl
 
 ---
 
-[← Lists](../09_Lists/) · [Roadmap](../README.md) · [F-Strings →](../11_F-Strings/)
+[← Lists](../09_Lists/) · [Course index](../README.md#topic-index) · [F-Strings →](../11_F-Strings/)

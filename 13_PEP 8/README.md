@@ -1,5 +1,9 @@
 # 13. PEP 8
 
+[← Docstrings](../12_Docstrings/) · [Course index](../README.md#topic-index) · [Recursion →](../14_Recursion/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **PEP 8** is the style guide for Python code. PEP stands for Python Enhancement Proposal. It gives conventions for writing code that other people can read and maintain.
@@ -106,7 +110,7 @@ The indented return belongs to the function. The print starts at the left margin
 - [ ] [Use lowercase names for variables/functions](./Practice/Use%20lowercase%20names%20for%20variables%20or%20functions.py)
 - [ ] [Use `PascalCase` for classes](./Practice/Use%20PascalCase%20for%20classes.py)
 - [ ] [Keep lines reasonably short](./Practice/Keep%20lines%20reasonably%20short.py)
-- [ ] Rewrite one old project according to PEP 8 *(Independent exercise)*
+- [ ] Rewrite one old project according to PEP 8 *(Independent practice)*
 
 ## Theory and viva questions
 
@@ -137,4 +141,4 @@ Further reading · [PEP 8, Style Guide for Python Code](https://peps.python.org/
 
 ---
 
-[← Docstrings](../12_Docstrings/) · [Roadmap](../README.md) · [Recursion →](../14_Recursion/)
+[← Docstrings](../12_Docstrings/) · [Course index](../README.md#topic-index) · [Recursion →](../14_Recursion/)

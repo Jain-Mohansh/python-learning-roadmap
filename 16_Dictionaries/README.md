@@ -1,18 +1,22 @@
 # 16. Dictionaries
 
+[← Sets](../15_Sets/) · [Course index](../README.md#topic-index) · [For Loop with Else →](../17_For%20Loop%20with%20Else/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **dictionary** (`dict`) stores pairs of **keys** and **values**. A key lets you look up its value. In `{101: 84}`, the roll number 101 is the key and the score 84 is its value.
+
+## What you’ll practise
+
+Look up a score, update a record and tell the difference between a missing mark and a zero.
 
 ## Syntax
 
 ```python
 marks = {101: 84, 102: 91}
 ```
-
-## What you’ll practise
-
-Look up a score, update a record and tell the difference between a missing mark and a zero.
 
 ## Find a score by roll number
 
@@ -120,7 +124,7 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Create a phone book](./medium/Create%20a%20phone%20book.py)
 - [ ] [Count word frequency](./medium/Count%20word%20frequency.py)
 - [ ] [Count character frequency](./medium/Count%20character%20frequency.py)
-- [ ] Find the key with the largest value. *(Independent exercise)*
+- [ ] [Find all keys tied for the largest value](./medium/Find%20the%20key%20with%20the%20largest%20value.py)
 - [ ] [Merge two dictionaries](./medium/Merge%20two%20dictionaries.py)
 - [ ] [Sort a dictionary by values](./medium/Sort%20a%20dictionary%20by%20values.py)
 - [ ] [Find duplicate values](./medium/Find%20duplicate%20values.py)
@@ -131,7 +135,7 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Build a student management system](./Challenge/Build%20a%20student%20management%20system.py)
 - [ ] [Create nested dictionaries for multiple students](./Challenge/Create%20nested%20dictionaries%20for%20multiple%20students.py)
 
-## Interview questions
+## Theory and viva questions
 
 Try answering aloud, then expand each question to check your reasoning.
 
@@ -158,4 +162,4 @@ No. A key must be hashable. For a key that includes both class section and roll 
 
 ---
 
-[← Sets](../15_Sets/) · [Roadmap](../README.md) · [For Loop with Else →](../17_For%20Loop%20with%20Else/)
+[← Sets](../15_Sets/) · [Course index](../README.md#topic-index) · [For Loop with Else →](../17_For%20Loop%20with%20Else/)

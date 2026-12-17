@@ -1,8 +1,16 @@
 # 04. Conditional Statements
 
+[← Strings](../03_Strings/) · [Course index](../README.md#topic-index) · [Match-Case Statements →](../05_Match-Case%20Statements/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **conditional statement** lets Python decide which lines of code to run. A condition is a test such as `seats > 0` that gives either `True` or `False`.
+
+## What you’ll practise
+
+Write a condition, choose between alternatives and test what happens at the exact point where the answer changes.
 
 ## Syntax
 
@@ -11,10 +19,6 @@ seats = 2
 if seats > 0:
     print("Seat available")
 ```
-
-## What you’ll practise
-
-Write a condition, choose between alternatives and test what happens at the exact point where the answer changes.
 
 ## Check a library book
 
@@ -126,7 +130,7 @@ Try each question before opening its link. Tick it off in your own copy when you
 - [ ] [Create an age-based ticket pricing system](./Challenge/Create%20an%20age-based%20ticket%20pricing%20system.py)
 - [ ] [Create a BMI calculator](./Challenge/Create%20a%20BMI%20calculator..py)
 
-## Interview questions
+## Theory and viva questions
 
 <details>
 <summary>Can you use if without else?</summary>
@@ -151,4 +155,4 @@ Use `0 <= score <= 100`.
 
 ---
 
-← [Strings](../03_Strings/) · [Roadmap](../README.md) · [Match-Case Statements](../05_Match-Case%20Statements/) →
+[← Strings](../03_Strings/) · [Course index](../README.md#topic-index) · [Match-Case Statements →](../05_Match-Case%20Statements/)

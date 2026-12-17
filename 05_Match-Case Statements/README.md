@@ -1,8 +1,16 @@
 # 05. Match-Case Statements
 
+[← Conditional Statements](../04_Conditional%20Statements/) · [Course index](../README.md#topic-index) · [Loops →](../06_Loops/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **match statement** compares a value with a series of patterns. Each `case` describes a pattern. Python runs the first case that matches. You’ll need **Python 3.10 or newer**.
+
+## What you’ll practise
+
+Build a small menu, group choices that share an answer and handle unexpected input.
 
 ## Syntax
 
@@ -14,10 +22,6 @@ match choice:
     case _:
         print("Try again")
 ```
-
-## What you’ll practise
-
-Build a small menu, group choices that share an answer and handle unexpected input.
 
 ## Choose a canteen snack
 
@@ -128,7 +132,7 @@ Try each question before opening its link. Tick it off in your own copy when you
 
 - [ ] [Build a command-line application using `match-case` for all menu operations](./Challenge/Build%20a%20command-line%20application%20using%20match-case%20for%20all%20menu%20operations.py)
 
-## Interview questions
+## Theory and viva questions
 
 <details>
 <summary>Do you need break after each case?</summary>
@@ -153,4 +157,4 @@ For a range such as `marks >= 75`, an `if` condition is usually clearer. A menu 
 
 ---
 
-← [Conditional Statements](../04_Conditional%20Statements/) · [Roadmap](../README.md) · [Loops](../06_Loops/) →
+[← Conditional Statements](../04_Conditional%20Statements/) · [Course index](../README.md#topic-index) · [Loops →](../06_Loops/)

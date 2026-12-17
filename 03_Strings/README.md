@@ -1,18 +1,22 @@
 # 03. Strings
 
+[← User Input](../02_User%20Input/) · [Course index](../README.md#topic-index) · [Conditional Statements →](../04_Conditional%20Statements/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **string** (`str`) is a sequence of characters used to store text. A letter, a space and a digit can each be a character. Put the text inside single or double quotes, as in `"Jaipur"`.
+
+## What you’ll practise
+
+Read a character by its position, take part of a string and clean up text without losing the original.
 
 ## Syntax
 
 ```python
 city = "Jaipur"
 ```
-
-## What you’ll practise
-
-Read a character by its position, take part of a string and clean up text without losing the original.
 
 ## Why keep a roll number as text?
 
@@ -131,7 +135,7 @@ Try each question before opening the linked file. Tick it off in your own copy o
 - [ ] [Find the first non-repeating character](./Challenge/Find%20the%20first%20non-repeating%20character.py)
 - [ ] [Reverse a string without using `[::-1]`](./Challenge/Reverse%20a%20string%20without%20using%20sclicing.py)
 
-## Interview questions
+## Theory and viva questions
 
 Try answering aloud, then expand each question to check your reasoning.
 
@@ -158,4 +162,4 @@ Compare the word with `word[::-1]`. For example, `"madam"` reads the same both w
 
 ---
 
-[← User Input](../02_User%20Input/) · [Roadmap](../README.md) · [Conditional Statements →](../04_Conditional%20Statements/)
+[← User Input](../02_User%20Input/) · [Course index](../README.md#topic-index) · [Conditional Statements →](../04_Conditional%20Statements/)

@@ -1,5 +1,9 @@
 # 08. Functions
 
+[← Break and Continue](../07_Break%20and%20Continue/) · [Course index](../README.md#topic-index) · [Lists →](../09_Lists/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **function** is a named block of code that performs a task when you call it. It can receive values, called **arguments**, and send a result back with `return`.
@@ -128,11 +132,11 @@ A default supplies a value when the caller leaves out an argument. The second ca
 
 ### Medium
 
-- [ ] Create `is_prime(number)` *(Independent exercise)*
+- [ ] Create `is_prime(number)` *(Independent practice)*
 - [ ] [Create `factorial(number)`](./medium/Create%20factorial%28number%29.py)
 - [ ] [Create `calculate_average(numbers)`](./medium/Create%20calculate_average%28numbers%29.py)
-- [ ] Create `find_max(numbers)` without `max()` *(Independent exercise)*
-- [ ] Create `find_min(numbers)` without `min()` *(Independent exercise)*
+- [ ] Create `find_max(numbers)` without `max()` *(Independent practice)*
+- [ ] Create `find_min(numbers)` without `min()` *(Independent practice)*
 - [ ] [Create a vowel-counting function](./medium/Create%20a%20vowel-counting%20function.py)
 - [ ] [Create a palindrome-checking function](./medium/Create%20a%20palindrome-checking%20function.py)
 - [ ] [Create a string-reversing function](./medium/Create%20a%20string-reversing%20function.py)
@@ -171,4 +175,4 @@ The current call ends. Ordinary statements below that return in the same block d
 
 ---
 
-[← Break and Continue](../07_Break%20and%20Continue/) · [Roadmap](../README.md) · [Lists →](../09_Lists/)
+[← Break and Continue](../07_Break%20and%20Continue/) · [Course index](../README.md#topic-index) · [Lists →](../09_Lists/)

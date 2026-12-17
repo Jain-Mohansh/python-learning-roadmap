@@ -1,5 +1,9 @@
 # 06. Loops
 
+[← Match-Case Statements](../05_Match-Case%20Statements/) · [Course index](../README.md#topic-index) · [Break and Continue →](../07_Break%20and%20Continue/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 A **loop** repeats a block of code. One trip through the block is called an **iteration**. The indented lines form the **loop body**.
@@ -116,20 +120,20 @@ The numbers in parentheses give the runs on each ball. The final print sits outs
 ### Medium
 
 - [ ] [Count the number of digits in an integer](./medium/Count%20the%20number%20of%20digits%20in%20an%20integer.py)
-- [ ] Reverse an integer *(Independent exercise)*
+- [ ] Reverse an integer *(Independent practice)*
 - [ ] [Find the sum of digits](./medium/Find%20the%20sum%20of%20digits.py)
 - [ ] [Find the product of digits](./medium/Find%20the%20product%20of%20digits.py)
 - [ ] [Check whether a number is prime](./medium/Check%20whether%20a%20number%20is%20prime.py)
-- [ ] Print all prime numbers between 1 and 100 *(Independent exercise)*
+- [ ] Print all prime numbers between 1 and 100 *(Independent practice)*
 - [ ] [Generate Fibonacci numbers](./medium/Generate%20Fibonacci%20numbers.py)
-- [ ] Print a star triangle *(Independent exercise)*
-- [ ] Print a pyramid pattern *(Independent exercise)*
-- [ ] Print multiplication tables from 1 to 10 *(Independent exercise)*
+- [ ] Print a star triangle *(Independent practice)*
+- [ ] Print a pyramid pattern *(Independent practice)*
+- [ ] Print multiplication tables from 1 to 10 *(Independent practice)*
 
 ### Challenge
 
 - [ ] [Create a number guessing game](./Challenge/Create%20a%20number%20guessing%20game.py)
-- [ ] Find Armstrong numbers in a range *(Independent exercise)*
+- [ ] Find Armstrong numbers in a range *(Independent practice)*
 - [ ] [Find perfect numbers in a range](./Challenge/Find%20perfect%20numbers%20in%20a%20range.py)
 
 ## Theory and viva questions
@@ -159,4 +163,4 @@ The condition would stay true because `pages` would remain 12. The loop would ke
 
 ---
 
-[← Match-Case Statements](../05_Match-Case%20Statements/) · [Roadmap](../README.md) · [Break and Continue →](../07_Break%20and%20Continue/)
+[← Match-Case Statements](../05_Match-Case%20Statements/) · [Course index](../README.md#topic-index) · [Break and Continue →](../07_Break%20and%20Continue/)

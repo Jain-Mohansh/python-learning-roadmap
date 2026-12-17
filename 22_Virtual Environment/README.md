@@ -1,8 +1,16 @@
 # 22. Virtual Environment
 
+[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
+## Definition
+
 A virtual environment gives a Python project its own set of installed packages. For example, your weather app can use one version of Requests while another project uses a different version.
 
-**Your task** — Install Requests in one environment, prove that a second environment cannot see it, then recreate the first environment’s package setup.
+## What you’ll practise
+
+Install Requests in one environment, check whether a fresh environment can see it and restore the same packages there.
 
 ## 1. Create a practice folder
 
@@ -104,7 +112,23 @@ Share your code and `requirements.txt`. Keep the environments local. Add these p
 .venv2/
 ```
 
-## Practice checklist
+## Common mistakes
+
+> [!WARNING]
+> Check the interpreter path before installing packages. A new terminal may use your system Python until you activate the environment again.
+
+## Quick revision
+
+| Command | Purpose |
+| --- | --- |
+| `python -m venv .venv` | Create an environment using the selected Python interpreter. |
+| `python -m pip list` | List packages visible to the current interpreter. |
+| `python -m pip freeze` | Print installed versions for a requirements file. |
+| `deactivate` | Leave the environment in the current terminal. |
+
+## Practice questions
+
+[Browse the six practice scripts](./Practice/) · [Check your interpreter](./Practice/check_environment.py) · [Explore the environment manager](./Practice/environment_manager.py)
 
 Mark a task complete when you can do it independently.
 
@@ -118,3 +142,30 @@ Mark a task complete when you can do it independently.
 - [ ] Deactivate the environment.
 - [ ] Create a separate virtual environment for a project.
 - [ ] Understand why virtual environments are useful.
+
+## Theory and viva questions
+
+<details>
+<summary>Why give two projects separate environments?</summary>
+
+Each project can install the versions it needs. Upgrading a package in one environment leaves the other project’s installation alone.
+
+</details>
+
+<details>
+<summary>Does deactivation delete a package?</summary>
+
+No. The packages stay in the environment directory. Activate it again to use them.
+
+</details>
+
+<details>
+<summary>Can you use an environment without activating it?</summary>
+
+Yes. From `venv-demo`, run `.\.venv\Scripts\python.exe -m pip list` on Windows or `./.venv/bin/python -m pip list` on macOS or Linux.
+
+</details>
+
+---
+
+[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index)

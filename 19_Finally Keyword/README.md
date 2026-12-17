@@ -1,4 +1,8 @@
-# 19. The finally keyword
+# 19. Finally Keyword
+
+[← Exception Handling](../18_Exception%20Handling/) · [Course index](../README.md#topic-index) · [Custom Errors →](../20_Custom%20Errors/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
 ## Definition
 
@@ -155,4 +159,4 @@ No. Python must still be running to execute the block. Abrupt process terminatio
 
 ---
 
-[← Exception Handling](../18_Exception%20Handling/) · [Roadmap](../README.md) · [Custom Errors →](../20_Custom%20Errors/)
+[← Exception Handling](../18_Exception%20Handling/) · [Course index](../README.md#topic-index) · [Custom Errors →](../20_Custom%20Errors/)

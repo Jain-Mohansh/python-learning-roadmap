@@ -1,4 +1,8 @@
-# 17. The for loop with else
+# 17. For Loop with Else
+
+[← Dictionaries](../16_Dictionaries/) · [Course index](../README.md#topic-index) · [Exception Handling →](../18_Exception%20Handling/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
 ## Definition
 
@@ -149,4 +153,4 @@ Yes. It runs when the condition becomes false, including when it is false at the
 
 ---
 
-[← Dictionaries](../16_Dictionaries/) · [Roadmap](../README.md) · [Exception Handling →](../18_Exception%20Handling/)
+[← Dictionaries](../16_Dictionaries/) · [Course index](../README.md#topic-index) · [Exception Handling →](../18_Exception%20Handling/)

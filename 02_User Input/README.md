@@ -1,18 +1,22 @@
 # 02. User Input
 
+[← Type Casting](../01_Type%20Casting/) · [Course index](../README.md#topic-index) · [Strings →](../03_Strings/)
+
+[Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
+
 ## Definition
 
 **User input** is information someone gives a running program. Python’s `input()` displays a prompt, waits for Enter and returns what the person typed as a string.
+
+## What you’ll practise
+
+Ask clear questions and use the answers in calculations. In each sample run, the text after a prompt is what you type.
 
 ## Syntax
 
 ```python
 answer = input("Your answer: ")
 ```
-
-## What you’ll practise
-
-Ask clear questions and use the answers in calculations. In each sample run, the text after a prompt is what you type.
 
 ## Greet a classmate
 
@@ -114,7 +118,7 @@ Try each question before opening its link. Tick it off in your own copy when you
 - [ ] [Build a menu-driven calculator](./Challenge/Build%20a%20menu-driven%20calculator.py)
 - [ ] [Build a simple ATM menu using user input](./Challenge/Build%20a%20simple%20ATM%20menu%20using%20user%20input.py)
 
-## Interview questions
+## Theory and viva questions
 
 <details>
 <summary>What does input() return when you type 42?</summary>
@@ -139,4 +143,4 @@ Keep identifiers such as `"007"` as text when their exact spelling matters.
 
 ---
 
-← [Type Casting](../01_Type%20Casting/) · [Roadmap](../README.md) · [Strings](../03_Strings/) →
+[← Type Casting](../01_Type%20Casting/) · [Course index](../README.md#topic-index) · [Strings →](../03_Strings/)
