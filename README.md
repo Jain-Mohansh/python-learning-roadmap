@@ -6,7 +6,7 @@
   <a href="https://github.com/Jain-Mohansh/python-learning-roadmap/stargazers"><img src="https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><strong>22 chapter guides · 236 Python files</strong></p>
+<p align="center"><strong>23 chapter guides · 246 Python files</strong></p>
 
 [Start learning](./01_Type%20Casting/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Practice challenges](#practice-challenges)
 
@@ -85,11 +85,12 @@ The first line joins two strings. The second converts both prices to integers be
 | [20. Custom Errors](./20_Custom%20Errors/) | Raise an exception when a value breaks a rule. |
 | [21. enumerate()](./21_enumerate%28%29/) | Track a position and its value as you loop. |
 
-### 22 · Environment setup
+### 22–23 · Environments and modules
 
 | Topic | What you’ll practise |
 | --- | --- |
 | [22. Virtual Environment](./22_Virtual%20Environment/) | Create two environments and check where packages are installed. |
+| [23. Import in Python](./23_Import%20in%20Python/) | Import functions and write a module to calculate total and average marks. |
 
 ## Run a program
 

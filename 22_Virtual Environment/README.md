@@ -1,6 +1,6 @@
 # 22. Virtual Environment
 
-[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index)
+[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index) · [Import in Python →](../23_Import%20in%20Python/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -168,4 +168,4 @@ Yes. From `venv-demo`, run `.\.venv\Scripts\python.exe -m pip list` on Windows o
 
 ---
 
-[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index)
+[← enumerate()](../21_enumerate%28%29/) · [Course index](../README.md#topic-index) · [Import in Python →](../23_Import%20in%20Python/)
