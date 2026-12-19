@@ -1,6 +1,6 @@
 # 23. Import in Python
 
-[← Virtual Environment](../22_Virtual%20Environment/) · [Course index](../README.md#topic-index)
+[← Virtual Environment](../22_Virtual%20Environment/) · [Course index](../README.md#topic-index) · [Main Guard →](../24_Main%20Guard/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -208,4 +208,4 @@ No. That statement gives you the name `sqrt`. Use `import math` if you want to w
 
 ---
 
-[← Virtual Environment](../22_Virtual%20Environment/) · [Course index](../README.md#topic-index)
+[← Virtual Environment](../22_Virtual%20Environment/) · [Course index](../README.md#topic-index) · [Main Guard →](../24_Main%20Guard/)
