@@ -1,6 +1,6 @@
 # 24. Main Guard — `if __name__ == "__main__":`
 
-[← Import in Python](../23_Import%20in%20Python/) · [Course index](../README.md#topic-index)
+[← Import in Python](../23_Import%20in%20Python/) · [Course index](../README.md#topic-index) · [OS Module →](../25_OS%20Module/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -172,4 +172,4 @@ The first import of `calculator` will print all four example results before the 
 
 ---
 
-[← Import in Python](../23_Import%20in%20Python/) · [Course index](../README.md#topic-index)
+[← Import in Python](../23_Import%20in%20Python/) · [Course index](../README.md#topic-index) · [OS Module →](../25_OS%20Module/)
