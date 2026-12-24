@@ -1,6 +1,6 @@
 # 25. OS Module
 
-[← Main Guard](../24_Main%20Guard/) · [Course index](../README.md#topic-index)
+[← Main Guard](../24_Main%20Guard/) · [Course index](../README.md#topic-index) · [Local and Global Variables →](../26_Local%20and%20Global%20Variables/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -162,4 +162,4 @@ We want the size of a file. The size reported for a directory does not tell us t
 
 ---
 
-[← Main Guard](../24_Main%20Guard/) · [Course index](../README.md#topic-index)
+[← Main Guard](../24_Main%20Guard/) · [Course index](../README.md#topic-index) · [Local and Global Variables →](../26_Local%20and%20Global%20Variables/)
