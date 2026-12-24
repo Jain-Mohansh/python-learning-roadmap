@@ -6,9 +6,9 @@
   <a href="https://github.com/Jain-Mohansh/python-learning-roadmap/stargazers"><img src="https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><strong>26 chapter guides · 269 Python files</strong></p>
+<p align="center"><strong>27 chapter guides · 275 Python files</strong></p>
 
-[Start learning](./01_Type%20Casting/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Practice challenges](#practice-challenges)
+[Start learning](./00_Getting%20Started/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Practice challenges](#practice-challenges)
 
 Learn Python by calculating the cost of notebooks, keeping score in a cricket match and building a contact manager. Each chapter includes worked examples, practice tasks and questions for viva revision.
 
@@ -44,10 +44,11 @@ The first line joins two strings. The second converts both prices to integers be
 
 **For coding practice**, pick a question and write your own solution first. Run it with a different input before comparing it with the linked Python file.
 
-### 01–05 · Values, input and decisions
+### 00–05 · Getting started, values, input and decisions
 
 | Topic | What you’ll practise |
 | --- | --- |
+| [00. Getting Started](./00_Getting%20Started/) | Set up Python, run your first program and calculate a notebook bill. |
 | [01. Type Casting](./01_Type%20Casting/) | Convert the text `"25"` into a number you can add. |
 | [02. User Input](./02_User%20Input/) | Read two marks from the keyboard and calculate their sum. |
 | [03. Strings](./03_Strings/) | Keep the leading zeros in a roll number like `"007"`. |
@@ -97,6 +98,8 @@ The first line joins two strings. The second converts both prices to integers be
 
 ## Run a program
 
+New to Python? [Set up Python and VS Code](./00_Getting%20Started/#set-up-python-and-vs-code) first.
+
 Use Python 3.10 or newer for the `match` examples. If you already have the repository on your computer, open its main folder in VS Code and launch the terminal. Otherwise, download and extract the ZIP from **Code → Download ZIP**, or clone it with Git.
 
 ```bash
@@ -104,21 +107,21 @@ git clone https://github.com/Jain-Mohansh/python-learning-roadmap.git
 cd python-learning-roadmap
 ```
 
-Run [a type conversion example](./01_Type%20Casting/easy/convert%20100%20to%20a%20string.py) from the repository root.
+Run [Hello World](./00_Getting%20Started/Practice/hello_world.py) from the repository root.
 
 **Windows**
 
 ```powershell
-py "01_Type Casting/easy/convert 100 to a string.py"
+py "00_Getting Started/Practice/hello_world.py"
 ```
 
 **macOS or Linux**
 
 ```bash
-python3 "01_Type Casting/easy/convert 100 to a string.py"
+python3 "00_Getting Started/Practice/hello_world.py"
 ```
 
-The program prints `100` twice. Look at the type shown below each number. The first is `int` and the second is `str`. What would happen if you multiplied each value by 2?
+You should see `Hello, World!`. Change `World` to your name, save the file and run it again.
 
 ## Practice challenges
 

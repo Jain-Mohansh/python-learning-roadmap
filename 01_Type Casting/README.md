@@ -1,6 +1,6 @@
 # 01. Type Casting
 
-[Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)
+[← Getting Started](../00_Getting%20Started/) · [Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -148,4 +148,4 @@ No. It returns an integer. Assign it to a variable if you want to use it again.
 
 ---
 
-[Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)
+[← Getting Started](../00_Getting%20Started/) · [Course index](../README.md#topic-index) · [User Input →](../02_User%20Input/)
