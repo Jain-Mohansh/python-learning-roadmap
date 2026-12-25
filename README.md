@@ -8,7 +8,7 @@
 
 <p align="center"><strong>27 chapter guides · 275 Python files</strong></p>
 
-[Start learning](./00_Getting%20Started/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Practice challenges](#practice-challenges)
+[Start learning](./00_Getting%20Started/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Learning roadmap](./ROADMAP.md) · [Practice challenges](#practice-challenges)
 
 Learn Python by calculating the cost of notebooks, keeping score in a cricket match and building a contact manager. Each chapter includes worked examples, practice tasks and questions for viva revision.
 
