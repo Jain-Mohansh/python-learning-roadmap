@@ -137,7 +137,9 @@ You should see `Hello, World!`. Change `World` to your name, save the file and r
 
 I’m Mohansh Jain. I started this repository to keep track of my Python practice. I mark a problem complete when I can solve it on my own and explain why the solution works.
 
-These are my practice attempts. If you find a mistake, please [open an issue](https://github.com/Jain-Mohansh/python-learning-roadmap/issues/new) with the file path, the input you tried and the output you expected. A small example that reproduces the problem helps me check the fix.
+## Contributing
+
+Found a confusing explanation or a program that gives the wrong answer? [Open an issue](https://github.com/Jain-Mohansh/python-learning-roadmap/issues/new) or follow the [contribution guide](./CONTRIBUTING.md) to suggest a fix or add a practice question.
 
 ## License
 
