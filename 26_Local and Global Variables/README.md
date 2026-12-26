@@ -1,6 +1,6 @@
 # 26. Local and Global Variables
 
-[← OS Module](../25_OS%20Module/) · [Course index](../README.md#topic-index)
+[← OS Module](../25_OS%20Module/) · [Course index](../README.md#topic-index) · [File I/O →](../27_File%20IO/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -180,4 +180,4 @@ Several functions can change the same value. If the score is wrong, you may have
 
 ---
 
-[← OS Module](../25_OS%20Module/) · [Course index](../README.md#topic-index)
+[← OS Module](../25_OS%20Module/) · [Course index](../README.md#topic-index) · [File I/O →](../27_File%20IO/)

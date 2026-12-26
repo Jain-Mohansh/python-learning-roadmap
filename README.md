@@ -6,7 +6,7 @@
   <a href="https://github.com/Jain-Mohansh/python-learning-roadmap/stargazers"><img src="https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><strong>27 chapter guides · 275 Python files</strong></p>
+<p align="center"><strong>28 chapter guides · 293 Python files in chapters</strong></p>
 
 [Start learning](./00_Getting%20Started/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Learning roadmap](./ROADMAP.md) · [Practice challenges](#practice-challenges)
 
@@ -86,7 +86,7 @@ The first line joins two strings. The second converts both prices to integers be
 | [20. Custom Errors](./20_Custom%20Errors/) | Raise an exception when a value breaks a rule. |
 | [21. enumerate()](./21_enumerate%28%29/) | Track a position and its value as you loop. |
 
-### 22–26 · Environments, modules, files and scope
+### 22–27 · Environments, modules, files and scope
 
 | Topic | What you’ll practise |
 | --- | --- |
@@ -95,6 +95,7 @@ The first line joins two strings. The second converts both prices to integers be
 | [24. Main Guard](./24_Main%20Guard/) | Run a calculator demo directly and import its functions without printing the demo. |
 | [25. OS Module](./25_OS%20Module/) | Work with paths and build a command-line file explorer. |
 | [26. Local and Global Variables](./26_Local%20and%20Global%20Variables/) | Trace a cricket score and decide when to return a value or use `global`. |
+| [27. File I/O](./27_File%20IO/) | Save notes and build a contact manager, expense tracker and student database. |
 
 ## Run a program
 

@@ -2,7 +2,7 @@
 
 [Start with Chapter 00](./00_Getting%20Started/) · [Course index](./README.md#topic-index) · [Upcoming chapters](#upcoming-chapters) · [Mini-projects](#mini-projects)
 
-**Available now** — Chapter 00 and Chapters 01–26. **Up next** — Chapter 27, File I/O.
+**Available now** — Chapter 00 and Chapters 01–27. **Up next** — Chapter 28, Lambda Functions.
 
 New to Python? Start with the setup guide. If you already write Python, try the checkpoint at the end of each section. Start studying where you first get stuck.
 
@@ -59,6 +59,7 @@ Copy this checklist into your own notes. Tick a chapter when you can solve a pra
 - [ ] [24. Main Guard](./24_Main%20Guard/)
 - [ ] [25. OS Module](./25_OS%20Module/)
 - [ ] [26. Local and Global Variables](./26_Local%20and%20Global%20Variables/)
+- [ ] [27. File I/O](./27_File%20IO/)
 
 **Checkpoint** — Put a score calculation in a module. Import it from another file and check that the demo stays silent. Can you update two teams’ scores without sharing one global variable?
 
@@ -68,7 +69,6 @@ These topics are planned. Links will appear as the guides are published.
 
 | Chapter | Topic | What to try |
 | --- | --- | --- |
-| 27 | File I/O | Write notes to a text file, append a line and count the words. |
 | 28 | Lambda functions | Sort students by marks using a short function. |
 | 29 | `map()` | Convert a list of marks from strings to integers. |
 | 30 | `filter()` | Keep marks that meet a pass mark. |
