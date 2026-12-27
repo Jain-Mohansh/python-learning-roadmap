@@ -1,6 +1,6 @@
 # 27. File I/O
 
-[← Local and Global Variables](../26_Local%20and%20Global%20Variables/) · [Course index](../README.md#topic-index)
+[← Local and Global Variables](../26_Local%20and%20Global%20Variables/) · [Course index](../README.md#topic-index) · [Lambda Functions →](../28_Lambda%20Functions/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -160,4 +160,4 @@ A phone number is an identifier. Converting `00123` to an integer loses the lead
 
 ---
 
-[← Local and Global Variables](../26_Local%20and%20Global%20Variables/) · [Course index](../README.md#topic-index)
+[← Local and Global Variables](../26_Local%20and%20Global%20Variables/) · [Course index](../README.md#topic-index) · [Lambda Functions →](../28_Lambda%20Functions/)
