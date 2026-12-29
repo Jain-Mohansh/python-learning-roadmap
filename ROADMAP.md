@@ -2,7 +2,7 @@
 
 [Start with Chapter 00](./00_Getting%20Started/) · [Course index](./README.md#topic-index) · [Upcoming chapters](#upcoming-chapters) · [Mini-projects](#mini-projects)
 
-**Available now** — Chapter 00 and Chapters 01–28. **Up next** — Chapter 29, `map()`.
+**Available now** — Chapter 00 and Chapters 01–29. **Up next** — Chapter 30, `filter()`.
 
 New to Python? Start with the setup guide. If you already write Python, try the checkpoint at the end of each section. Start studying where you first get stuck.
 
@@ -66,6 +66,7 @@ Copy this checklist into your own notes. Tick a chapter when you can solve a pra
 ### Work with functions and collections
 
 - [ ] [28. Lambda Functions](./28_Lambda%20Functions/)
+- [ ] [29. map()](./29_map%28%29/)
 
 **Checkpoint** — Sort students by marks. What happens if two students have the same score?
 
@@ -75,7 +76,6 @@ These topics are planned. Links will appear as the guides are published.
 
 | Chapter | Topic | What to try |
 | --- | --- | --- |
-| 29 | `map()` | Convert a list of marks from strings to integers. |
 | 30 | `filter()` | Keep marks that meet a pass mark. |
 | 31 | `reduce()` | Combine several values into one result. |
 | 32 | `is` vs `==` | Compare two lists with equal contents and check their identity. |

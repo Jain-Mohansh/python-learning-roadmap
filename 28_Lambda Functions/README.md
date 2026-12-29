@@ -1,6 +1,6 @@
 # 28. Lambda Functions
 
-[← File I/O](../27_File%20IO/) · [Course index](../README.md#topic-index)
+[← File I/O](../27_File%20IO/) · [Course index](../README.md#topic-index) · [map() →](../29_map%28%29/)
 
 [Definition](#definition) · [Quick revision](#quick-revision) · [Practice](#practice-questions) · [Viva](#theory-and-viva-questions)
 
@@ -154,4 +154,4 @@ No. Print `students` after `ranked` to check.
 
 ---
 
-[← File I/O](../27_File%20IO/) · [Course index](../README.md#topic-index)
+[← File I/O](../27_File%20IO/) · [Course index](../README.md#topic-index) · [map() →](../29_map%28%29/)
