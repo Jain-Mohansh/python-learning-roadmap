@@ -6,7 +6,7 @@
   <a href="https://github.com/Jain-Mohansh/python-learning-roadmap/stargazers"><img src="https://img.shields.io/github/stars/Jain-Mohansh/python-learning-roadmap?style=flat-square" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><strong>30 chapter guides · 307 Python files in chapters</strong></p>
+<p align="center"><strong>31 chapter guides · 314 Python files in chapters</strong></p>
 
 [Start learning](./00_Getting%20Started/) · [Run your first program](#run-a-program) · [All chapters](#topic-index) · [Learning roadmap](./ROADMAP.md) · [Practice challenges](#practice-challenges)
 
@@ -97,12 +97,13 @@ The first line joins two strings. The second converts both prices to integers be
 | [26. Local and Global Variables](./26_Local%20and%20Global%20Variables/) | Trace a cricket score and decide when to return a value or use `global`. |
 | [27. File I/O](./27_File%20IO/) | Save notes and build a contact manager, expense tracker and student database. |
 
-### 28–29 · Lambda functions and map()
+### 28–30 · Lambda functions, map() and filter()
 
 | Topic | What you’ll practise |
 | --- | --- |
 | [28. Lambda Functions](./28_Lambda%20Functions/) | Sort a class list by marks and compare map and filter. |
 | [29. map()](./29_map%28%29/) | Convert marks to numbers and calculate notebook costs from two lists. |
+| [30. filter()](./30_filter%28%29/) | Pick passing marks and search a class register by first letter. |
 
 ## Run a program
 
